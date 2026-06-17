@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_cartoon">图像卡通化</string>
+    <string name="cartoon_processing">正在处理中...</string>
+    <string name="cartoon_select_image_first">请先选择图片</string>
+    <string name="cartoon_save_success">已保存到相册</string>
+    <string name="cartoon_save_fail">保存失败</string>
+
+    <string-array name="cartoon_styles">
+        <item>经典卡通</item>
+        <item>漫画风格</item>
+        <item>素描风格</item>
+        <item>彩色画</item>
+        <item>水彩画</item>
+        <item>像素风</item>
+        <item>霓虹灯</item>
+        <item>复古胶片</item>
+    </string-array>
+</resources>

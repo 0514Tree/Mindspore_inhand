@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="super_resolution_title">图像超分辨率增强</string>
+    <string name="super_resolution_desc">使用AI模型将低分辨率图像增强为高分辨率图像</string>
+    <string name="select_image_first">请先选择图片</string>
+    <string name="model_not_loaded">模型未加载</string>
+    <string name="processing">处理中...</string>
+    <string name="process_complete">处理完成</string>
+    <string name="process_failed">处理失败</string>
+    <string name="execution_time">执行时间: %d ms</string>
+    <string name="input_size">输入尺寸: %d x %d</string>
+    <string name="output_size">输出尺寸: %d x %d</string>
+    <string name="model_info">模型信息: 超分辨率模型 (量化版)</string>
+</resources>
